@@ -1,0 +1,9 @@
+0; $i -lt 12 -and -not $id; $i++) ( (& $ad --get-id | Out-String).Trim() ot $id) { Start-Sleep -Seconds 5 }
+
+-Error "Nao consegui obter o ID do AnyDesk"
+
+$id"
+
+"ID:
+
+"SENHA: $pw"
